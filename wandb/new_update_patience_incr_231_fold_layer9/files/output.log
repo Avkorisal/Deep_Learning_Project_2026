@@ -1,0 +1,42 @@
+Start 231 fold Training
+
+Epoch [1/50], Loss: 0.1086, Accuracy: 85.38%
+Validation Loss: 0.7789, Accuracy: 79.56%
+Saved model with best validation loss to AST_train_Last/new_with_update_9thbest231_model_AST.pth
+Epoch [2/50], Loss: 0.0585, Accuracy: 97.49%
+Validation Loss: 0.8859, Accuracy: 80.34%
+Epoch [3/50], Loss: 0.0511, Accuracy: 98.47%
+Validation Loss: 0.9837, Accuracy: 80.25%
+Epoch [4/50], Loss: 0.0263, Accuracy: 98.87%
+Validation Loss: 0.9881, Accuracy: 80.87%
+Epoch [5/50], Loss: 0.0192, Accuracy: 99.06%
+Validation Loss: 1.0195, Accuracy: 81.09%
+Epoch [6/50], Loss: 0.0349, Accuracy: 99.23%
+Validation Loss: 1.0800, Accuracy: 80.88%
+Epoch [7/50], Loss: 0.0220, Accuracy: 99.30%
+Validation Loss: 1.0891, Accuracy: 81.35%
+Epoch [8/50], Loss: 0.0380, Accuracy: 99.35%
+Validation Loss: 1.0782, Accuracy: 81.21%
+Epoch [9/50], Loss: 0.0149, Accuracy: 99.40%
+Validation Loss: 1.1276, Accuracy: 81.12%
+Epoch [10/50], Loss: 0.0196, Accuracy: 99.42%
+Validation Loss: 1.1241, Accuracy: 81.41%
+Epoch [11/50], Loss: 0.0409, Accuracy: 99.49%
+Validation Loss: 1.1685, Accuracy: 81.33%
+Epoch [12/50], Loss: 0.0322, Accuracy: 99.51%
+Validation Loss: 1.1573, Accuracy: 81.77%
+Epoch [13/50], Loss: 0.0285, Accuracy: 99.56%
+Validation Loss: 1.1695, Accuracy: 81.66%
+Epoch [14/50], Loss: 0.0082, Accuracy: 99.53%
+Validation Loss: 1.2004, Accuracy: 81.26%
+Epoch [15/50], Loss: 0.0063, Accuracy: 99.56%
+Validation Loss: 1.2071, Accuracy: 81.19%
+Early stopping at epoch 15 as validation loss has not improved for 14 consecutive validations.
+END OF TRAINING
+231 Train Loss: 0.0273
+231 Training Accuracy : 0.993899995547442
+231 Validation Loss: 0.7789
+231 Validation Accuracy : 0.7955578491891785
+231 Test Loss: 0.7644
+231 Test Accuracy: 0.8071180538428908
+231 Average Test Accuracy : 86.52694610778443 %

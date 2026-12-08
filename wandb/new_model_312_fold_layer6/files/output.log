@@ -1,0 +1,35 @@
+Start 312 fold Training
+
+Epoch [1/50], Loss: 0.4864, Accuracy: 67.70%
+Validation Loss: 0.7573, Accuracy: 75.14%
+Saved model with best validation loss to AST_train_Last/new6thbest312_model_AST.pth
+Epoch [2/50], Loss: 0.3090, Accuracy: 87.23%
+Validation Loss: 0.8338, Accuracy: 75.55%
+Epoch [3/50], Loss: 0.2512, Accuracy: 91.21%
+Validation Loss: 0.8869, Accuracy: 76.08%
+Epoch [4/50], Loss: 0.2158, Accuracy: 93.08%
+Validation Loss: 0.9270, Accuracy: 76.24%
+Epoch [5/50], Loss: 0.1985, Accuracy: 94.21%
+Validation Loss: 0.9447, Accuracy: 76.79%
+Epoch [6/50], Loss: 0.1539, Accuracy: 94.92%
+Validation Loss: 0.9722, Accuracy: 76.60%
+Epoch [7/50], Loss: 0.1564, Accuracy: 95.40%
+Validation Loss: 1.0071, Accuracy: 76.71%
+Epoch [8/50], Loss: 0.1718, Accuracy: 95.75%
+Validation Loss: 1.0094, Accuracy: 76.92%
+Early stopping at epoch 8 as validation loss has not improved for 7 consecutive validations.
+END OF TRAINING
+312 Train Loss: 0.2511
+312 Training Accuracy : 0.9216867469879518
+312 Validation Loss: 0.7573
+312 Validation Accuracy : 0.7513539642296955
+312 Test Loss: 0.9412
+312 Test Accuracy: 0.7055943917558415
+312 Average Test Accuracy : 79.57957957957959 %
+Recap
+123 Test Loss: 0.8160 / 123 Test Accuracy: 0.7395769238403367
+123 Average Test Accuracy : 82.53012048192771 %
+231 Test Loss: 0.7634 / 231 Test Accuracy: 0.7451711075378075
+231 Average Test Accuracy : 82.63473053892216 %
+312 Test Loss: 0.9412 / 312 Test Accuracy: 0.7055943917558415
+312 Average Test Accuracy : 79.57957957957959 %

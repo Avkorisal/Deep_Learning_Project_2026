@@ -1,0 +1,89 @@
+(405476, 768)
+(404262, 768)
+(403048, 768)
+Using device: cpu
+Start 123 fold Training
+
+Epoch [1/50], Loss: 1.5348, Accuracy: 76.30%
+Validation Loss: 1.6779, Accuracy: 79.11%
+Saved model with best validation loss to AST_train_Last/AST_9thLayer_best123_model_AST.pth
+Epoch [2/50], Loss: 1.4852, Accuracy: 97.11%
+Validation Loss: 1.6688, Accuracy: 79.47%
+Saved model with best validation loss to AST_train_Last/AST_9thLayer_best123_model_AST.pth
+Epoch [3/50], Loss: 1.4895, Accuracy: 98.43%
+Validation Loss: 1.6636, Accuracy: 79.85%
+Saved model with best validation loss to AST_train_Last/AST_9thLayer_best123_model_AST.pth
+Epoch [4/50], Loss: 1.4756, Accuracy: 98.85%
+Validation Loss: 1.6640, Accuracy: 79.77%
+Epoch [5/50], Loss: 1.4707, Accuracy: 99.09%
+Validation Loss: 1.6650, Accuracy: 79.62%
+Epoch [6/50], Loss: 1.4754, Accuracy: 99.16%
+Validation Loss: 1.6646, Accuracy: 79.61%
+Epoch [7/50], Loss: 1.4714, Accuracy: 99.26%
+Validation Loss: 1.6588, Accuracy: 80.23%
+Saved model with best validation loss to AST_train_Last/AST_9thLayer_best123_model_AST.pth
+Epoch [8/50], Loss: 1.4697, Accuracy: 99.33%
+Validation Loss: 1.6601, Accuracy: 80.07%
+Epoch [9/50], Loss: 1.4740, Accuracy: 99.35%
+Validation Loss: 1.6654, Accuracy: 79.53%
+Epoch [10/50], Loss: 1.4733, Accuracy: 99.39%
+Validation Loss: 1.6651, Accuracy: 79.54%
+Epoch [11/50], Loss: 1.4677, Accuracy: 99.43%
+Validation Loss: 1.6619, Accuracy: 79.86%
+Epoch [12/50], Loss: 1.4647, Accuracy: 99.44%
+Validation Loss: 1.6596, Accuracy: 80.11%
+Epoch [13/50], Loss: 1.4615, Accuracy: 99.43%
+Validation Loss: 1.6624, Accuracy: 79.80%
+Epoch [14/50], Loss: 1.4668, Accuracy: 99.47%
+Validation Loss: 1.6586, Accuracy: 80.21%
+Saved model with best validation loss to AST_train_Last/AST_9thLayer_best123_model_AST.pth
+Epoch [15/50], Loss: 1.4718, Accuracy: 99.48%
+Validation Loss: 1.6573, Accuracy: 80.34%
+Saved model with best validation loss to AST_train_Last/AST_9thLayer_best123_model_AST.pth
+Epoch [16/50], Loss: 1.4772, Accuracy: 99.49%
+Validation Loss: 1.6614, Accuracy: 79.90%
+Epoch [17/50], Loss: 1.4683, Accuracy: 99.50%
+Validation Loss: 1.6608, Accuracy: 79.96%
+Epoch [18/50], Loss: 1.4667, Accuracy: 99.48%
+Validation Loss: 1.6573, Accuracy: 80.29%
+Epoch [19/50], Loss: 1.4706, Accuracy: 99.51%
+Validation Loss: 1.6585, Accuracy: 80.19%
+Epoch [20/50], Loss: 1.4653, Accuracy: 99.53%
+Validation Loss: 1.6621, Accuracy: 79.83%
+Epoch [21/50], Loss: 1.4636, Accuracy: 99.52%
+Validation Loss: 1.6565, Accuracy: 80.38%
+Saved model with best validation loss to AST_train_Last/AST_9thLayer_best123_model_AST.pth
+Epoch [22/50], Loss: 1.4632, Accuracy: 99.54%
+Validation Loss: 1.6580, Accuracy: 80.24%
+Epoch [23/50], Loss: 1.4632, Accuracy: 99.54%
+Validation Loss: 1.6584, Accuracy: 80.19%
+Epoch [24/50], Loss: 1.4665, Accuracy: 99.53%
+Validation Loss: 1.6571, Accuracy: 80.33%
+Epoch [25/50], Loss: 1.4633, Accuracy: 99.56%
+Validation Loss: 1.6588, Accuracy: 80.15%
+Epoch [26/50], Loss: 1.4674, Accuracy: 99.55%
+Validation Loss: 1.6549, Accuracy: 80.54%
+Saved model with best validation loss to AST_train_Last/AST_9thLayer_best123_model_AST.pth
+Epoch [27/50], Loss: 1.4629, Accuracy: 99.56%
+Validation Loss: 1.6583, Accuracy: 80.20%
+Epoch [28/50], Loss: 1.4720, Accuracy: 99.57%
+Validation Loss: 1.6607, Accuracy: 79.96%
+Epoch [29/50], Loss: 1.4722, Accuracy: 99.59%
+Validation Loss: 1.6645, Accuracy: 79.59%
+Epoch [30/50], Loss: 1.4624, Accuracy: 99.57%
+Validation Loss: 1.6620, Accuracy: 79.82%
+Epoch [31/50], Loss: 1.4645, Accuracy: 99.57%
+Validation Loss: 1.6562, Accuracy: 80.43%
+Epoch [32/50], Loss: 1.4679, Accuracy: 99.55%
+Validation Loss: 1.6614, Accuracy: 79.91%
+Epoch [33/50], Loss: 1.4647, Accuracy: 99.59%
+Validation Loss: 1.6655, Accuracy: 79.48%
+Early stopping at epoch 33 as validation loss has not improved for 7 consecutive validations.
+END OF TRAINING
+123 Train Loss: 1.4656
+123 Training Accuracy : 0.9959430397853387
+123 Validation Loss: 1.6831
+123 Validation Accuracy : 0.7775205188714249
+123 Test Loss: 1.6692
+123 Test Accuracy: 0.7913325459994839
+123 Average Test Accuracy : 85.2409638554217 %

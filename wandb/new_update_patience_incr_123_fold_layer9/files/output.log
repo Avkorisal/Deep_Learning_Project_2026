@@ -1,0 +1,46 @@
+(405476, 768)
+(404262, 768)
+(403048, 768)
+Using device: cpu
+Start 123 fold Training
+
+Epoch [1/50], Loss: 0.1289, Accuracy: 86.41%
+Validation Loss: 0.8104, Accuracy: 79.23%
+Saved model with best validation loss to AST_train_Last/new_with_update_9thbest123_model_AST.pth
+Epoch [2/50], Loss: 0.0521, Accuracy: 97.93%
+Validation Loss: 0.9433, Accuracy: 79.17%
+Epoch [3/50], Loss: 0.0541, Accuracy: 98.79%
+Validation Loss: 1.0166, Accuracy: 79.69%
+Epoch [4/50], Loss: 0.0125, Accuracy: 99.08%
+Validation Loss: 1.0164, Accuracy: 80.42%
+Epoch [5/50], Loss: 0.0447, Accuracy: 99.26%
+Validation Loss: 1.0405, Accuracy: 80.64%
+Epoch [6/50], Loss: 0.0162, Accuracy: 99.38%
+Validation Loss: 1.1082, Accuracy: 80.25%
+Epoch [7/50], Loss: 0.0125, Accuracy: 99.43%
+Validation Loss: 1.1239, Accuracy: 80.95%
+Epoch [8/50], Loss: 0.0457, Accuracy: 99.48%
+Validation Loss: 1.1679, Accuracy: 80.26%
+Epoch [9/50], Loss: 0.0112, Accuracy: 99.52%
+Validation Loss: 1.2068, Accuracy: 80.63%
+Epoch [10/50], Loss: 0.0368, Accuracy: 99.56%
+Validation Loss: 1.2595, Accuracy: 79.63%
+Epoch [11/50], Loss: 0.0049, Accuracy: 99.58%
+Validation Loss: 1.2853, Accuracy: 79.96%
+Epoch [12/50], Loss: 0.0120, Accuracy: 99.60%
+Validation Loss: 1.2808, Accuracy: 80.34%
+Epoch [13/50], Loss: 0.0040, Accuracy: 99.63%
+Validation Loss: 1.2908, Accuracy: 80.60%
+Epoch [14/50], Loss: 0.0189, Accuracy: 99.66%
+Validation Loss: 1.3280, Accuracy: 80.14%
+Epoch [15/50], Loss: 0.0054, Accuracy: 99.66%
+Validation Loss: 1.3315, Accuracy: 80.31%
+Early stopping at epoch 15 as validation loss has not improved for 14 consecutive validations.
+END OF TRAINING
+123 Train Loss: 0.0213
+123 Training Accuracy : 0.9956421588454064
+123 Validation Loss: 0.8106
+123 Validation Accuracy : 0.7922584858334446
+123 Test Loss: 0.7778
+123 Test Accuracy: 0.7991256624521149
+123 Average Test Accuracy : 84.63855421686746 %

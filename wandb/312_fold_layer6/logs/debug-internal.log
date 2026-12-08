@@ -1,0 +1,12 @@
+{"time":"2026-12-05T21:24:59.8213153-08:00","level":"INFO","msg":"wandb-core"}
+{"time":"2026-12-05T21:24:59.8218431-08:00","level":"INFO","msg":"stream: starting","core version":"0.31.0"}
+{"time":"2026-12-05T21:24:59.8255335-08:00","level":"INFO","msg":"stream: created new stream","id":"10ic45wj"}
+{"time":"2026-12-05T21:24:59.8260577-08:00","level":"INFO","msg":"handler: started"}
+{"time":"2026-12-05T21:24:59.827716-08:00","level":"INFO","msg":"stream: started"}
+{"time":"2026-12-05T21:24:59.827716-08:00","level":"INFO","msg":"sender: started"}
+{"time":"2026-12-05T21:24:59.827716-08:00","level":"INFO","msg":"writer: started","stream_id":"10ic45wj"}
+{"time":"2026-12-05T21:34:46.4941682-08:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-12-05T21:34:46.5046108-08:00","level":"INFO","msg":"stream: finishing up"}
+{"time":"2026-12-05T21:34:46.5046108-08:00","level":"INFO","msg":"handler: closed"}
+{"time":"2026-12-05T21:34:46.5056557-08:00","level":"INFO","msg":"sender: closed"}
+{"time":"2026-12-05T21:34:46.5056557-08:00","level":"INFO","msg":"stream: all finished"}

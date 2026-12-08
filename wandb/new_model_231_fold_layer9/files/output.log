@@ -1,0 +1,28 @@
+Start 231 fold Training
+
+Epoch [1/50], Loss: 0.1557, Accuracy: 81.69%
+Validation Loss: 0.7702, Accuracy: 79.58%
+Saved model with best validation loss to AST_train_Last/new9thbest231_model_AST.pth
+Epoch [2/50], Loss: 0.0855, Accuracy: 96.65%
+Validation Loss: 0.8721, Accuracy: 80.27%
+Epoch [3/50], Loss: 0.0636, Accuracy: 97.98%
+Validation Loss: 0.9573, Accuracy: 80.16%
+Epoch [4/50], Loss: 0.0393, Accuracy: 98.55%
+Validation Loss: 1.0423, Accuracy: 80.26%
+Epoch [5/50], Loss: 0.0402, Accuracy: 98.81%
+Validation Loss: 1.0971, Accuracy: 80.52%
+Epoch [6/50], Loss: 0.0272, Accuracy: 99.01%
+Validation Loss: 1.1161, Accuracy: 80.40%
+Epoch [7/50], Loss: 0.0550, Accuracy: 99.11%
+Validation Loss: 1.1506, Accuracy: 80.48%
+Epoch [8/50], Loss: 0.0366, Accuracy: 99.18%
+Validation Loss: 1.2146, Accuracy: 79.89%
+Early stopping at epoch 8 as validation loss has not improved for 7 consecutive validations.
+END OF TRAINING
+231 Train Loss: 0.0420
+231 Training Accuracy : 0.9884802430107208
+231 Validation Loss: 0.7702
+231 Validation Accuracy : 0.795751374526111
+231 Test Loss: 0.7515
+231 Test Accuracy: 0.8001139401592203
+231 Average Test Accuracy : 85.02994011976048 %

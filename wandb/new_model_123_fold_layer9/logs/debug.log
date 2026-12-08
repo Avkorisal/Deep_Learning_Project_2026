@@ -1,0 +1,23 @@
+2026-12-07 11:32:00,932 INFO    MainThread:10800 [wandb_setup.py:_flush():81] Current SDK version is 0.31.0
+2026-12-07 11:32:00,932 INFO    MainThread:10800 [wandb_setup.py:_flush():81] Configure stats pid to 10800
+2026-12-07 11:32:00,932 INFO    MainThread:10800 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-12-07 11:32:00,932 INFO    MainThread:10800 [wandb_init.py:setup_run_log_directory():740] Logging user logs to C:\Users\julia\Documents\Deep Learning Project\Music-genre-classification-main\AST\wandb\offline-run-20261207_113200-egjfxzi1\logs\debug.log
+2026-12-07 11:32:00,932 INFO    MainThread:10800 [wandb_init.py:setup_run_log_directory():741] Logging internal logs to C:\Users\julia\Documents\Deep Learning Project\Music-genre-classification-main\AST\wandb\offline-run-20261207_113200-egjfxzi1\logs\debug-internal.log
+2026-12-07 11:32:00,932 INFO    MainThread:10800 [wandb_init.py:init():784] calling init triggers
+2026-12-07 11:32:00,932 INFO    MainThread:10800 [wandb_init.py:init():789] wandb.init called with sweep_config: {}
+config: {'architecture': 'ResidualMLP', 'dataset': 'AST', '_wandb': {}}
+2026-12-07 11:32:00,932 INFO    MainThread:10800 [wandb_init.py:init():832] starting backend
+2026-12-07 11:32:03,212 INFO    MainThread:10800 [wandb_init.py:init():847] sending inform_init request
+2026-12-07 11:32:03,300 INFO    MainThread:10800 [wandb_init.py:init():852] backend started and connected
+2026-12-07 11:32:03,342 INFO    MainThread:10800 [wandb_init.py:init():922] updated telemetry
+2026-12-07 11:32:03,350 INFO    MainThread:10800 [wandb_init.py:init():940] communicating run to backend with 90.0 second timeout
+2026-12-07 11:32:03,356 INFO    MainThread:10800 [wandb_init.py:init():977] starting run threads in backend
+2026-12-07 11:32:03,654 INFO    MainThread:10800 [wandb_run.py:_console_start():2528] atexit reg
+2026-12-07 11:32:03,654 INFO    MainThread:10800 [wandb_run.py:_redirect():2378] redirect: wrap_raw
+2026-12-07 11:32:03,655 INFO    MainThread:10800 [wandb_run.py:_redirect():2447] Wrapping output streams.
+2026-12-07 11:32:03,655 INFO    MainThread:10800 [wandb_run.py:_redirect():2470] Redirects installed.
+2026-12-07 11:32:04,069 INFO    MainThread:10800 [wandb_init.py:init():1015] run started, returning control to user process
+2026-12-07 11:47:48,917 INFO    MainThread:10800 [wandb_run.py:_finish():2300] finishing run AST/egjfxzi1
+2026-12-07 11:47:48,922 INFO    MainThread:10800 [wandb_run.py:_atexit_cleanup():2495] got exitcode: 0
+2026-12-07 11:47:48,922 INFO    MainThread:10800 [wandb_run.py:_restore():2477] restore
+2026-12-07 11:47:48,922 INFO    MainThread:10800 [wandb_run.py:_restore():2483] restore done
